@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "DSA Problem Timer",
+  "version": "1.0.0",
+  "description": "A simple popup timer to track time spent solving coding problems.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
